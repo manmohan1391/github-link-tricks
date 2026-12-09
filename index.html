@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>6 GitHub link tricks · cheat sheet</title>
+<meta name="description" content="Change a few letters in a GitHub link, or press one key: a diagram, a code editor, or the whole project as text. A one-page cheat sheet from @manushipsai.">
+<meta property="og:title" content="6 GitHub link tricks">
+<meta property="og:description" content="Change a few letters in a GitHub link and get a diagram, an editor, or the whole project as text.">
+<meta name="theme-color" content="#14120f">
+<style>
+  :root {
+    color-scheme: dark;
+    --bg: #14120f;
+    --card: #1d1a16;
+    --line: #2e2a24;
+    --text: #f3ede4;
+    --muted: #a89f92;
+    --accent: #ffb547;
+    --add: #7ee2a8;
+    --add-bg: rgba(126, 226, 168, .12);
+    --del: #ff8a7a;
+    --del-bg: rgba(255, 138, 122, .12);
+    --mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text); font: 16px/1.55 var(--sans);
+    background-image: radial-gradient(circle at 1px 1px, rgba(255,255,255,.045) 1px, transparent 0);
+    background-size: 22px 22px;
+  }
+  main { max-width: 680px; margin: 0 auto; padding: 48px 20px 64px; }
+  a { color: inherit; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+
+  .kicker { font: 600 12px/1 var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--accent); }
+  h1 { font-size: clamp(36px, 9vw, 56px); line-height: 1.02; letter-spacing: -.035em; margin: 14px 0 16px; font-weight: 800; }
+  h1 em { font-style: normal; color: var(--accent); }
+  .lede { color: var(--muted); font-size: 18px; margin: 0 0 12px; max-width: 34em; }
+  .lede b { color: var(--text); font-weight: 600; }
+  .example { font: 13px/1.4 var(--mono); color: var(--muted); margin: 0 0 36px; }
+  .example code { color: var(--text); }
+
+  ol.tricks { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; }
+  .trick {
+    min-width: 0; position: relative; background: var(--card); border: 1px solid var(--line); border-radius: 18px;
+    padding: 20px 16px 18px;
+  }
+  .num {
+    position: absolute; top: 18px; right: 20px; font: 800 44px/1 var(--sans); letter-spacing: -.04em;
+    color: transparent; -webkit-text-stroke: 1px #4a443b;
+  }
+  .trick h2 { font-size: 20px; line-height: 1.25; margin: 0 56px 14px 0; letter-spacing: -.01em; }
+  .url {
+    font: clamp(12px, 3.5vw, 15px)/1.55 var(--mono); background: #100e0c; border: 1px solid var(--line); border-radius: 12px;
+    padding: 12px 14px; overflow-x: auto; white-space: nowrap; margin: 0 0 14px;
+  }
+  .url .row { display: block; }
+  .url .row + .row { margin-top: 2px; }
+  .url .sign { display: inline-block; width: 1.4em; color: var(--muted); user-select: none; }
+  .url del { text-decoration: none; color: var(--del); background: var(--del-bg); border-radius: 4px; padding: 0 2px; }
+  .url ins { text-decoration: none; color: var(--add); background: var(--add-bg); border-radius: 4px; padding: 0 2px; }
+  .url .dim { color: var(--muted); }
+  .keys { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin: 0 0 14px; color: var(--muted); font-size: 15px; }
+  kbd {
+    display: inline-grid; place-items: center; min-width: 44px; height: 44px; padding: 0 12px;
+    font: 700 22px/1 var(--mono); color: var(--text); background: linear-gradient(#2a2620, #211e19);
+    border: 1px solid #4a443b; border-bottom-width: 4px; border-radius: 10px;
+  }
+  .get { margin: 0 0 16px; color: var(--muted); }
+  .get b { color: var(--text); font-weight: 600; }
+  .try {
+    display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 10px 16px;
+    border-radius: 999px; background: var(--accent); color: #1a1204; font-weight: 700; font-size: 15px;
+    text-decoration: none; transition: transform .15s ease, background-color .15s ease;
+  }
+  .try:hover { background: #ffc46e; transform: translateY(-1px); }
+  .try span { font-family: var(--mono); font-weight: 500; font-size: 13px; opacity: .75; }
+
+  .bonus { margin: 40px 0 0; padding: 24px 20px; border-radius: 18px; border: 1px dashed #5a5246; }
+  .bonus h2 { margin: 6px 0 4px; font-size: 22px; letter-spacing: -.01em; }
+  .bonus p { margin: 0 0 14px; color: var(--muted); }
+  .bonus ol { margin: 0; padding-left: 1.3em; }
+  .bonus li { margin: 6px 0; }
+  .bonus li::marker { color: var(--accent); font-weight: 700; }
+
+  footer { margin-top: 44px; padding-top: 22px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+  footer h3 { font: 600 12px/1 var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--text); margin: 0 0 12px; }
+  footer ul { list-style: none; padding: 0; margin: 0 0 18px; display: grid; gap: 6px; }
+  footer a { color: var(--text); text-underline-offset: 3px; text-decoration-color: #5a5246; }
+  footer a:hover { text-decoration-color: var(--accent); }
+  .ig { display: inline-flex; gap: 8px; align-items: center; margin-top: 6px; font-weight: 600; color: var(--text); }
+
+  @media (min-width: 720px) {
+    main { padding-top: 80px; }
+    .trick { padding: 26px 28px 24px; }
+    .num { right: 28px; top: 22px; font-size: 52px; }
+  }
+  @media (prefers-reduced-motion: reduce) { .try { transition: none; } .try:hover { transform: none; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="kicker">Cheat sheet · @manushipsai</div>
+    <h1>6 GitHub link <em>tricks</em></h1>
+    <p class="lede">Change a few letters in a GitHub link, or press one key, and you get <b>a diagram</b>, <b>a code editor</b>, or <b>the whole project as text</b>.</p>
+    <p class="example">Every example uses React: <code>facebook/react</code>. Swap in any public project.</p>
+  </header>
+
+  <ol class="tricks">
+    <li class="trick">
+      <span class="num" aria-hidden="true">01</span>
+      <h2>Swap <code>hub</code> for <code>diagram</code></h2>
+      <div class="url" aria-label="Change github.com to gitdiagram.com">
+        <span class="row"><span class="sign">−</span>git<del>hub</del>.com<span class="dim">/facebook/react</span></span>
+        <span class="row"><span class="sign">+</span>git<ins>diagram</ins>.com<span class="dim">/facebook/react</span></span>
+      </div>
+      <p class="get"><b>You get:</b> a diagram of the project.</p>
+      <a class="try" href="https://gitdiagram.com/facebook/react">Try it <span>gitdiagram.com</span></a>
+    </li>
+
+    <li class="trick">
+      <span class="num" aria-hidden="true">02</span>
+      <h2>See its star history</h2>
+      <div class="url" aria-label="On star-history.com, type owner slash project; separate projects with commas">
+        <span class="row"><span class="sign">→</span>star-history.com</span>
+        <span class="row"><span class="sign">+</span><ins>facebook/react</ins><span class="dim">,</span><ins>vuejs/core</ins></span>
+      </div>
+      <p class="get"><b>You get:</b> how the project's stars grew over time. Add more projects with commas.</p>
+      <a class="try" href="https://www.star-history.com/#facebook/react&amp;Date">Try it <span>star-history.com</span></a>
+    </li>
+
+    <li class="trick">
+      <span class="num" aria-hidden="true">03</span>
+      <h2>Add <code>1s</code> after github</h2>
+      <div class="url" aria-label="Change github.com to github1s.com">
+        <span class="row"><span class="sign">−</span>github.com<span class="dim">/facebook/react</span></span>
+        <span class="row"><span class="sign">+</span>github<ins>1s</ins>.com<span class="dim">/facebook/react</span></span>
+      </div>
+      <p class="get"><b>You get:</b> the code in a VS Code-style viewer, in your browser. Read-only.</p>
+      <a class="try" href="https://github1s.com/facebook/react">Try it <span>github1s.com</span></a>
+    </li>
+
+    <li class="trick">
+      <span class="num" aria-hidden="true">04</span>
+      <h2>Press dot to edit</h2>
+      <div class="keys"><kbd>.</kbd> on any project page, or</div>
+      <div class="url" aria-label="Change github.com to github.dev">
+        <span class="row"><span class="sign">−</span>github.<del>com</del><span class="dim">/react/react</span></span>
+        <span class="row"><span class="sign">+</span>github.<ins>dev</ins><span class="dim">/react/react</span></span>
+      </div>
+      <p class="get"><b>You get:</b> an editor in your browser. Sign in to use it, then edit and commit to save to the repo.</p>
+      <a class="try" href="https://github.dev/react/react/blob/main/README.md">Try it <span>github.dev</span></a>
+    </li>
+
+    <li class="trick">
+      <span class="num" aria-hidden="true">05</span>
+      <h2>Press b for blame</h2>
+      <div class="keys"><kbd>b</kbd> on any file page</div>
+      <p class="get"><b>You get:</b> who last changed each line, with the commit and the date.</p>
+      <a class="try" href="https://github.com/facebook/react/blame/main/README.md">Try it <span>React README</span></a>
+    </li>
+
+    <li class="trick">
+      <span class="num" aria-hidden="true">06</span>
+      <h2>Swap <code>hub</code> for <code>ingest</code></h2>
+      <div class="url" aria-label="Change github.com to gitingest.com">
+        <span class="row"><span class="sign">−</span>git<del>hub</del>.com<span class="dim">/react/react</span></span>
+        <span class="row"><span class="sign">+</span>git<ins>ingest</ins>.com<span class="dim">/react/react</span></span>
+      </div>
+      <p class="get"><b>You get:</b> the project's files as 1 text file: a summary, the folder tree and the file contents. Big files are skipped.</p>
+      <a class="try" href="https://gitingest.com/react/react">Try it <span>gitingest.com</span></a>
+    </li>
+  </ol>
+
+  <section class="bonus" aria-labelledby="bonus">
+    <div class="kicker">Bonus</div>
+    <h2 id="bonus">An AI workflow</h2>
+    <p>Our idea, not a feature of these tools.</p>
+    <ol>
+      <li>Open the project with trick 6 and copy the part you need.</li>
+      <li>Paste it into an AI chatbot like Claude and ask which file handles the feature you care about.</li>
+      <li>Open that file with trick 3 to read it.</li>
+    </ol>
+  </section>
+
+  <footer>
+    <h3>Sources</h3>
+    <ul>
+      <li>1 · <a href="https://github.com/ahmedkhaleel2004/gitdiagram">GitDiagram</a></li>
+      <li>2 · <a href="https://www.star-history.com/blog/how-to-use-github-star-history">Star History: how to use it</a></li>
+      <li>3 · <a href="https://github.com/conwnet/github1s">GitHub1s</a></li>
+      <li>4 · <a href="https://docs.github.com/en/codespaces/the-githubdev-web-based-editor">GitHub Docs: the github.dev editor</a></li>
+      <li>5 · <a href="https://docs.github.com/en/get-started/accessibility/keyboard-shortcuts">GitHub Docs: keyboard shortcuts</a></li>
+      <li>6 · <a href="https://github.com/coderamp-labs/gitingest">Gitingest</a></li>
+    </ul>
+    <p>Checked on 9 December 2026. These sites can change.</p>
+    <a class="ig" href="https://www.instagram.com/manushipsai/">More like this: @manushipsai on Instagram →</a>
+  </footer>
+</main>
+</body>
+</html>
