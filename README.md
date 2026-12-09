@@ -1,16 +1,53 @@
-# 6 GitHub link tricks: cheat sheet
-
 Change a few letters in a GitHub link, or press one key, and you get a diagram, a code editor, or the whole project as text.
 Every example below uses React (`facebook/react`). Swap in any public project.
 
-| # | Do this | You get | Try it |
-|---|---|---|---|
-| 1 | In the link, change **`hub`** to **`diagram`** | A diagram of the project | [gitdiagram.com/facebook/react](https://gitdiagram.com/facebook/react) |
-| 2 | Go to **star-history.com** and type `owner/project`. Add more projects with commas | How the project's stars grew over time | [star-history.com/#facebook/react&Date](https://www.star-history.com/#facebook/react&Date) |
-| 3 | Add **`1s`** after `github` | The code in a VS Code-style viewer in your browser. Read-only | [github1s.com/facebook/react](https://github1s.com/facebook/react) |
-| 4 | On a project page, press the **`.`** key, or change `github.com` to **`github.dev`** | An editor in your browser. Sign in to use it, then edit and commit to save to the repo | [github.dev/react/react/blob/main/README.md](https://github.dev/react/react/blob/main/README.md) |
-| 5 | On a file page, press **`b`** | Blame: who last changed each line, with the commit and date | [React README, blame view](https://github.com/facebook/react/blame/main/README.md) |
-| 6 | In the link, change **`hub`** to **`ingest`** | The project's files as 1 text file: a summary, the folder tree and the file contents (big files are skipped) | [gitingest.com/react/react](https://gitingest.com/react/react) |
+## 1. Swap `hub` for `diagram`
+
+**Do this:** In the link, change **hub** to **diagram**.
+
+**You get:** A diagram of the project.
+
+**Try it:** [gitdiagram.com/facebook/react](https://gitdiagram.com/facebook/react)
+
+## 2. Star history
+
+**Do this:** Go to **star-history.com** and type `owner/project`. Add more projects with commas.
+
+**You get:** How the project's stars grew over time.
+
+**Try it:** [star-history.com/#facebook/react](https://www.star-history.com/#facebook/react&Date)
+
+## 3. Add `1s`
+
+**Do this:** Add **1s** after github: `github1s.com/...`
+
+**You get:** The code in a VS Code-style viewer in your browser. Read-only.
+
+**Try it:** [github1s.com/facebook/react](https://github1s.com/facebook/react)
+
+## 4. Press `.`
+
+**Do this:** On a project page, press the **.** key, or change `github.com` to **github.dev**.
+
+**You get:** An editor in your browser. Sign in to use it, then edit and commit to save to the repo.
+
+**Try it:** [github.dev/react/react](https://github.dev/react/react/blob/main/README.md)
+
+## 5. Press `b`
+
+**Do this:** On a file page, press **b**.
+
+**You get:** Blame: who last changed each line, with the commit and date.
+
+**Try it:** [React README, blame view](https://github.com/facebook/react/blame/main/README.md)
+
+## 6. Swap `hub` for `ingest`
+
+**Do this:** In the link, change **hub** to **ingest**.
+
+**You get:** The project's files as 1 text file: a summary, the folder tree and the file contents. Big files are skipped.
+
+**Try it:** [gitingest.com/react/react](https://gitingest.com/react/react)
 
 ## Bonus: an AI workflow
 
