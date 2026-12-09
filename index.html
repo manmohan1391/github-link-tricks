@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>6 GitHub link tricks + 10 more · cheat sheet</title>
+<title>16 GitHub link tricks · cheat sheet</title>
 <meta name="description" content="Change a few letters in a GitHub link, or press one key: a diagram, a code editor, or the whole project as text. A one-page cheat sheet from @manushipsai.">
-<meta property="og:title" content="6 GitHub link tricks + 10 more">
+<meta property="og:title" content="16 GitHub link tricks">
 <meta property="og:description" content="Change a few letters in a GitHub link and get a diagram, an editor, or the whole project as text.">
 <meta name="theme-color" content="#14120f">
 <style>
@@ -90,17 +90,6 @@
   .more { margin: 44px 0 0; }
   .more > h2 { font-size: clamp(26px, 6.5vw, 34px); letter-spacing: -.03em; margin: 8px 0 6px; }
   .more > p { color: var(--muted); margin: 0 0 22px; }
-  .group { font: 600 12px/1 var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--muted); margin: 26px 0 10px; }
-  .mini { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; }
-  .mini li { min-width: 0; background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; }
-  .mini .url { margin: 0 0 8px; padding: 9px 12px; font-size: clamp(11.5px, 3.3vw, 14px); }
-  .mini .keys { margin: 0 0 8px; }
-  .mini kbd { min-width: 36px; height: 36px; font-size: 17px; border-bottom-width: 3px; border-radius: 8px; padding: 0 9px; }
-  .mini .then { font: 12px var(--mono); color: var(--muted); }
-  .mini p { margin: 0; color: var(--muted); font-size: 15px; }
-  .mini p b { color: var(--text); font-weight: 600; }
-  .mini a.small { display: inline-block; margin-top: 8px; font: 600 13px var(--mono); color: var(--accent); text-decoration: none; padding: 6px 0; }
-  .mini a.small:hover { text-decoration: underline; text-underline-offset: 3px; }
   .badge { display: inline-block; font: 700 11px/1 var(--mono); color: #1a1204; background: var(--accent); border-radius: 999px; padding: 5px 9px; vertical-align: 6px; margin-left: 6px; letter-spacing: .04em; }
 
   footer { margin-top: 44px; padding-top: 22px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
@@ -124,7 +113,7 @@
     <div class="kicker">Cheat sheet · @manushipsai</div>
     <h1>6 GitHub link <em>tricks</em></h1>
     <p class="lede">Change a few letters in a GitHub link, or press one key, and you get <b>a diagram</b>, <b>a code editor</b>, or <b>the whole project as text</b>.</p>
-    <p class="example">Plus 10 more links and shortcuts at the end. Every example uses React: <code>facebook/react</code>. Swap in any public project.</p>
+    <p class="example">Plus 10 more link tricks at the end. Every example uses React: <code>facebook/react</code>. Swap in any public project.</p>
   </header>
 
   <ol class="tricks">
@@ -195,24 +184,80 @@
 
   <section class="more" aria-labelledby="more">
     <div class="kicker">Bonus round</div>
-    <h2 id="more">More GitHub tricks <span class="badge">+10</span></h2>
-    <p>Not in the reel. Just as useful.</p>
-    <div class="group">More link tricks</div>
-    <ul class="mini">
-      <li><div class="url"><span class="row"><span class="sign">+</span><span class="dim">…/README.md</span><ins>?plain=1</ins></span></div><p><b>Read a Markdown file as plain text</b>, not the rendered page.</p><a class="small" href="https://github.com/facebook/react/blob/main/README.md?plain=1">Try it → README.md?plain=1</a></li>
-      <li><div class="url"><span class="row"><span class="sign">+</span><span class="dim">…/react</span><ins>/releases/latest</ins></span></div><p><b>Always the newest release.</b> The link never goes out of date.</p><a class="small" href="https://github.com/facebook/react/releases/latest">Try it → /releases/latest</a></li>
-      <li><div class="url"><span class="row"><span class="sign">+</span><span class="dim">…/react</span><ins>/archive/refs/heads/main.zip</ins></span></div><p><b>Download the code as a zip</b>, no git needed.</p><a class="small" href="https://github.com/facebook/react/archive/refs/heads/main.zip">Try it → main.zip</a></li>
-      <li><div class="url"><span class="row"><span class="sign">+</span><span class="dim">…/react</span><ins>/compare/v18.0.0...v18.1.0</ins></span></div><p><b>Everything that changed</b> between two versions, branches or commits.</p><a class="small" href="https://github.com/facebook/react/compare/v18.0.0...v18.1.0">Try it → /compare</a></li>
-      <li><div class="keys"><span class="then">click a line number, then</span> <kbd>Shift</kbd> <span class="then">+ click another</span></div><p><b>Link to exactly those lines.</b> The link highlights them for whoever opens it.</p><a class="small" href="https://github.com/facebook/react/blob/main/README.md#L3-L5">Try it → README.md#L3-L5</a></li>
-    </ul>
-    <div class="group">Keyboard shortcuts</div>
-    <ul class="mini">
-      <li><div class="keys"><kbd>t</kbd></div><p><b>File finder:</b> type part of a file name and jump to it.</p></li>
-      <li><div class="keys"><kbd>y</kbd></div><p><b>Permanent link:</b> turns the URL into one pinned to this exact commit, so it never changes.</p></li>
-      <li><div class="keys"><kbd>s</kbd> <span class="then">or</span> <kbd>/</kbd></div><p><b>Search</b> from anywhere on GitHub.</p></li>
-      <li><div class="keys"><kbd>g</kbd> <kbd>i</kbd></div><p><b>Go to Issues.</b> <kbd style="font-size:13px;min-width:26px;height:26px">g</kbd> <kbd style="font-size:13px;min-width:26px;height:26px">p</kbd> for pull requests, <kbd style="font-size:13px;min-width:26px;height:26px">g</kbd> <kbd style="font-size:13px;min-width:26px;height:26px">c</kbd> for code.</p></li>
-      <li><div class="keys"><kbd>?</kbd></div><p><b>Every shortcut</b> for the page you are on.</p></li>
-    </ul>
+    <h2 id="more">10 more link tricks <span class="badge">+10</span></h2>
+    <p>Not in the reel. Same idea: change the link, get something new.</p>
+    <ol class="tricks" start="7">
+    <li class="trick">
+      <span class="num" aria-hidden="true">07</span>
+      <h2>Swap <code>github</code> for <code>deepwiki</code></h2>
+      <div class="url"><span class="row"><span class="sign">−</span><del>github</del>.com<span class="dim">/facebook/react</span></span><span class="row"><span class="sign">+</span><ins>deepwiki</ins>.com<span class="dim">/facebook/react</span></span></div>
+      <p class="get"><b>You get:</b> an AI-written wiki of the project, made by Devin. Popular projects are ready; others you can submit.</p>
+      <a class="try" href="https://deepwiki.com/facebook/react">Try it <span>deepwiki.com</span></a>
+    </li>
+    <li class="trick">
+      <span class="num" aria-hidden="true">08</span>
+      <h2>Swap <code>hub</code> for <code>summarize</code></h2>
+      <div class="url"><span class="row"><span class="sign">−</span>git<del>hub</del>.com<span class="dim">/facebook/react</span></span><span class="row"><span class="sign">+</span>git<ins>summarize</ins>.com<span class="dim">/facebook/react</span></span></div>
+      <p class="get"><b>You get:</b> documentation for the project: an overview, the README, and how the code fits together.</p>
+      <a class="try" href="https://gitsummarize.com/facebook/react">Try it <span>gitsummarize.com</span></a>
+    </li>
+    <li class="trick">
+      <span class="num" aria-hidden="true">09</span>
+      <h2>Swap <code>hub</code> for <code>podcast</code></h2>
+      <div class="url"><span class="row"><span class="sign">−</span>git<del>hub</del>.com<span class="dim">/facebook/react</span></span><span class="row"><span class="sign">+</span>git<ins>podcast</ins>.com<span class="dim">/facebook/react</span></span></div>
+      <p class="get"><b>You get:</b> the project explained as a podcast, about 5 or 10 minutes. Sign in to listen.</p>
+      <a class="try" href="https://gitpodcast.com/facebook/react">Try it <span>gitpodcast.com</span></a>
+    </li>
+    <li class="trick">
+      <span class="num" aria-hidden="true">10</span>
+      <h2>Swap <code>github.com</code> for <code>gitmcp.io</code></h2>
+      <div class="url"><span class="row"><span class="sign">−</span><del>github.com</del><span class="dim">/facebook/react</span></span><span class="row"><span class="sign">+</span><ins>gitmcp.io</ins><span class="dim">/facebook/react</span></span></div>
+      <p class="get"><b>You get:</b> an MCP server link. Add it to your AI coding tool so it reads that project's real docs.</p>
+      <a class="try" href="https://gitmcp.io/facebook/react">Try it <span>gitmcp.io</span></a>
+    </li>
+    <li class="trick">
+      <span class="num" aria-hidden="true">11</span>
+      <h2>Add <code>.githistory.xyz</code> on a file</h2>
+      <div class="url"><span class="row"><span class="sign">−</span>github.com<span class="dim">/…/README.md</span></span><span class="row"><span class="sign">+</span>github<ins>.githistory.xyz</ins><span class="dim">/…/README.md</span></span></div>
+      <p class="get"><b>You get:</b> the file's history, animated one commit at a time, with who changed it and when.</p>
+      <a class="try" href="https://github.githistory.xyz/facebook/react/blob/main/README.md">Try it <span>React README</span></a>
+    </li>
+    <li class="trick">
+      <span class="num" aria-hidden="true">12</span>
+      <h2>Put <code>codewiki.google/</code> in front</h2>
+      <div class="url"><span class="row"><span class="sign">+</span><ins>codewiki.google/</ins>github.com<span class="dim">/…</span></span></div>
+      <p class="get"><b>You get:</b> Google's Code Wiki: a wiki of the project made with Gemini, with a chat to ask about the code.</p>
+      <a class="try" href="https://codewiki.google/github.com/facebook/react">Try it <span>codewiki.google</span></a>
+    </li>
+    <li class="trick">
+      <span class="num" aria-hidden="true">13</span>
+      <h2>Add <code>?plain=1</code> to a Markdown file</h2>
+      <div class="url"><span class="row"><span class="sign">+</span><span class="dim">…/README.md</span><ins>?plain=1</ins></span></div>
+      <p class="get"><b>You get:</b> the file as plain text with line numbers, not the rendered page.</p>
+      <a class="try" href="https://github.com/facebook/react/blob/main/README.md?plain=1">Try it <span>README.md?plain=1</span></a>
+    </li>
+    <li class="trick">
+      <span class="num" aria-hidden="true">14</span>
+      <h2>Add <code>/releases/latest</code></h2>
+      <div class="url"><span class="row"><span class="sign">+</span><span class="dim">…/react</span><ins>/releases/latest</ins></span></div>
+      <p class="get"><b>You get:</b> always the newest release. The link never goes out of date.</p>
+      <a class="try" href="https://github.com/facebook/react/releases/latest">Try it <span>/releases/latest</span></a>
+    </li>
+    <li class="trick">
+      <span class="num" aria-hidden="true">15</span>
+      <h2>Add <code>/archive/…/main.zip</code></h2>
+      <div class="url"><span class="row"><span class="sign">+</span><span class="dim">…</span><ins>/archive/refs/heads/main.zip</ins></span></div>
+      <p class="get"><b>You get:</b> the code as a zip download, no git needed.</p>
+      <a class="try" href="https://github.com/facebook/react/archive/refs/heads/main.zip">Try it <span>main.zip</span></a>
+    </li>
+    <li class="trick">
+      <span class="num" aria-hidden="true">16</span>
+      <h2>Add <code>/compare/a...b</code></h2>
+      <div class="url"><span class="row"><span class="sign">+</span><span class="dim">…/react</span><ins>/compare/v18.0.0...v18.1.0</ins></span></div>
+      <p class="get"><b>You get:</b> everything that changed between two versions, branches or commits.</p>
+      <a class="try" href="https://github.com/facebook/react/compare/v18.0.0...v18.1.0">Try it <span>/compare</span></a>
+    </li>
+    </ol>
   </section>
 
   <section class="bonus" aria-labelledby="bonus">
@@ -235,8 +280,13 @@
       <li>4 · <a href="https://docs.github.com/en/codespaces/the-githubdev-web-based-editor">GitHub Docs: the github.dev editor</a></li>
       <li>5 · <a href="https://docs.github.com/en/get-started/accessibility/keyboard-shortcuts">GitHub Docs: keyboard shortcuts</a></li>
       <li>6 · <a href="https://github.com/coderamp-labs/gitingest">Gitingest</a></li>
-      <li>More links · <a href="https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-a-permanent-link-to-a-code-snippet">Permanent links and ?plain=1</a>, <a href="https://docs.github.com/en/repositories/releasing-projects-on-github/linking-to-releases">Linking to releases</a>, <a href="https://docs.github.com/en/repositories/working-with-files/using-files/downloading-source-code-archives">Source code archives</a>, <a href="https://docs.github.com/en/pull-requests/committing-changes-to-your-project/viewing-and-comparing-commits/comparing-commits">Comparing commits</a></li>
-      <li>Shortcuts · <a href="https://docs.github.com/en/get-started/accessibility/keyboard-shortcuts">GitHub Docs: keyboard shortcuts</a></li>
+      <li>DeepWiki · <a href="https://docs.devin.ai/work-with-devin/deepwiki">Devin Docs: DeepWiki</a></li>
+      <li>GitSummarize · <a href="https://github.com/antarixxx/gitsummarize">GitSummarize</a></li>
+      <li>GitPodcast · <a href="https://github.com/BandarLabs/gitpodcast">GitPodcast</a></li>
+      <li>GitMCP · <a href="https://github.com/idosal/git-mcp">GitMCP</a></li>
+      <li>Git History · <a href="https://github.com/pomber/git-history">Git History</a></li>
+      <li>Code Wiki · <a href="https://codewiki.google/">Code Wiki</a></li>
+      <li>GitHub links · <a href="https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-a-permanent-link-to-a-code-snippet">?plain=1</a>, <a href="https://docs.github.com/en/repositories/releasing-projects-on-github/linking-to-releases">Linking to releases</a>, <a href="https://docs.github.com/en/repositories/working-with-files/using-files/downloading-source-code-archives">Source code archives</a>, <a href="https://docs.github.com/en/pull-requests/committing-changes-to-your-project/viewing-and-comparing-commits/comparing-commits">Comparing commits</a></li>
     </ul>
     <p>Checked on 9 December 2026. These sites can change.</p>
     <a class="ig" href="https://www.instagram.com/manushipsai/">More like this: @manushipsai on Instagram →</a>
